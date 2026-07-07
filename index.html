@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ministère de la Fonction Publique, du Travail et de l'Emploi</title>
+<style>
+  :root{
+    --vert:#0a7a2f;
+    --orange:#f47c20;
+    --jaune:#f7c000;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:linear-gradient(180deg,#ffffff 0%, #f2f7f2 100%);
+    padding:24px;
+    text-align:center;
+  }
+  .logo{
+    width:180px;
+    max-width:60vw;
+    margin-bottom:20px;
+    filter:drop-shadow(0 4px 10px rgba(0,0,0,0.15));
+  }
+  h1{
+    color:var(--vert);
+    font-size:1.4rem;
+    max-width:600px;
+    line-height:1.4;
+    margin:0 0 6px;
+  }
+  p.slogan{
+    color:var(--orange);
+    font-style:italic;
+    margin:0 0 30px;
+    font-size:1rem;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    width:280px;
+    max-width:80vw;
+    justify-content:center;
+    padding:14px 20px;
+    margin:10px 0;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    font-size:1rem;
+    transition:transform .15s ease, box-shadow .15s ease;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  }
+  .btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(0,0,0,0.2);
+  }
+  .btn-whatsapp{
+    background:#25D366;
+    color:#fff;
+  }
+  .btn-site{
+    background:var(--vert);
+    color:#fff;
+  }
+  footer{
+    margin-top:40px;
+    font-size:0.8rem;
+    color:#777;
+  }
+</style>
+</head>
+<body>
+
+  <img src="logo.jpeg" alt="Logo Ministère" class="logo">
+
+  <h1>Ministère de la Fonction Publique, du Travail et de l'Emploi</h1>
+  <p class="slogan">Servir la Nation, Valoriser le Travail</p>
+
+  <a class="btn btn-whatsapp" href="https://whatsapp.com/channel/0029VbAplXE1nozEUVrHpk2z" target="_blank" rel="noopener">
+    💬 Rejoindre la chaîne WhatsApp
+  </a>
+
+  <a class="btn btn-site" href="https://mfpte.gouv.ne" target="_blank" rel="noopener">
+    🌐 Site officiel du Ministère
+  </a>
+
+  <footer>République du Niger</footer>
+
+</body>
+</html>
